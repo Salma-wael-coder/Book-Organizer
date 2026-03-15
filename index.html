@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+        padding: 0;
+        margin: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body{
+        position: relative;
+        height: 100vh;
+        width: 100%;
+    }
+    h1{
+        text-transform: uppercase;
+        margin: 10px 10px;
+        padding: 10px 10px;
+        font-size: 45px;
+        font-weight: 700;
+    }
+    h3{
+        text-transform: capitalize;
+        padding: 8px 8px;
+        margin: 8px 8px;
+    }
+    #title,#author,#isbn{
+         padding: 8px 8px;
+        margin: 8px 8px;
+        width: 70%;
+        
+    }
+   #dark,#light{
+    padding: 6px 6px;
+    margin: 8px 8px;
+   }
+    button{
+        font-size: 25px;
+        background-color: rgb(76, 101, 26);
+        border-radius: 5px;
+        text-transform: capitalize;
+        cursor: pointer;
+        padding: 8px 8px;
+        margin: 6px 6px;
+    }
+    #btn{
+        width: 72%;
+    }
+    #clear{
+        position: absolute;
+        right: 30px;
+    }
+    
+  #pa{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#pa p{
+    width: 25%;
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0;
+}
+
+
+    #bookadded{
+        
+        /* width: 72%;
+        padding: 8px 8px;
+        margin: 8px 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center; */
+        width: 72%;
+ margin: 8px;
+
+
+    }
+        
+    </style>
+</head>
+<body>
+    <div id="addBook">
+ <h1>add book</h1>
+ <input id="dark" name="coursetype"  type="radio">Dark mode
+ <input id="light" name="coursetype" type="radio">light mode
+
+ <h3>book tittle</h3>
+ <input id="title" required autofocus type="text">
+ <h3>author</h3>
+  <input id="author" required type="text">
+  <h3>ISBN</h3>
+   <input id="isbn" required type="text">
+   <br><br>
+   <button id="btn">submit</button>
+    </div>
+    <div  id="bookadded">
+        <!-- <div  id="bb" >
+        <span>Tittle</span>
+        <span>Author</span>
+        <span>ISBN</span>
+
+    </div> -->
+    </div>
+    <button id="clear">clear all books</button>
+
+
+    <script src="index.js"></script>
+</body>
+</html
